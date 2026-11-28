@@ -538,7 +538,7 @@ class NotionWordPressUploader:
             "▶️https://www.crosshealthjp.org/go/watcher/site\n"
             "メンバーシップ（ウィークリーレポート全文）\n"
             "▶️https://www.crosshealthjp.org/go/watcher/membership\n"
-            "隔週の便り（無料・街の数字をひとつ）\n"
+            "街の数字の便り（無料）\n"
             "▶️https://www.crosshealthjp.org/go/watcher/letter"
         )
         api_url = f"{self.notion_base}/pages/{page_id}"
